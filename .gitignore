@@ -1,0 +1,17 @@
+## .NET
+**/bin/
+**/obj/
+**/out/
+**/publish/
+*.user
+*.suo
+
+## IDE
+.vs/
+.idea/
+.vscode/
+
+## Local configuration
+.env
+.env.*
+!.env.example

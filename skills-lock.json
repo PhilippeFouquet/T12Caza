@@ -1,0 +1,12 @@
+{
+  "skills": {
+    "openchoreo-developer": {
+      "commit": "5d9fd519e65e6661eee4c1dfb1a4435cb3dcc334",
+      "computedHash": "47477e6e342a93e2a2c506d63414dbde86946db62b21402376eec34e7f6893af",
+      "skillPath": "skills/openchoreo-developer/SKILL.md",
+      "source": "openchoreo/skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

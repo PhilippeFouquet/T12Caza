@@ -1,0 +1,11 @@
+apiVersion: openchoreo.dev/v1alpha1
+metadata:
+  name: t12caza-api
+endpoints:
+  - name: http
+    port: 8080
+    type: HTTP
+    visibility: [external]
+configurations:
+  env: []
+  files: []
